@@ -1,0 +1,112 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-13T19:36:27Z",
+    "component": {
+      "type": "application",
+      "name": "GeZi",
+      "version": "2.4.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-3.0-or-later"
+          }
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "application",
+      "name": "GeZi-download.exe",
+      "version": "2.4.5"
+    },
+    {
+      "type": "application",
+      "name": "GeZi.Application.dll",
+      "version": "2.4.5"
+    },
+    {
+      "type": "application",
+      "name": "GeZi.Core.dll",
+      "version": "2.4.5"
+    },
+    {
+      "type": "application",
+      "name": "GeZi.DownloadEngine.dll",
+      "version": "2.4.5"
+    },
+    {
+      "type": "application",
+      "name": "GeZi.Providers.dll",
+      "version": "2.4.5"
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Web.WebView2.Core.dll",
+      "version": "bundled"
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Web.WebView2.Wpf.dll",
+      "version": "bundled"
+    },
+    {
+      "type": "library",
+      "name": "System.Buffers.dll",
+      "version": "bundled"
+    },
+    {
+      "type": "library",
+      "name": "System.Memory.dll",
+      "version": "bundled"
+    },
+    {
+      "type": "library",
+      "name": "System.Net.Http.WinHttpHandler.dll",
+      "version": "bundled"
+    },
+    {
+      "type": "library",
+      "name": "System.Numerics.Vectors.dll",
+      "version": "bundled"
+    },
+    {
+      "type": "library",
+      "name": "System.Runtime.CompilerServices.Unsafe.dll",
+      "version": "bundled"
+    },
+    {
+      "type": "library",
+      "name": "WebView2Loader.dll",
+      "version": "bundled"
+    },
+    {
+      "type": "library",
+      "name": "libcrypto-3-x64.dll",
+      "version": "bundled"
+    },
+    {
+      "type": "library",
+      "name": "libssl-3-x64.dll",
+      "version": "bundled"
+    },
+    {
+      "type": "library",
+      "name": "vcruntime140.dll",
+      "version": "bundled"
+    },
+    {
+      "type": "library",
+      "name": "vcruntime140_1.dll",
+      "version": "bundled"
+    },
+    {
+      "type": "library",
+      "name": "zxing.dll",
+      "version": "bundled"
+    }
+  ]
+}
